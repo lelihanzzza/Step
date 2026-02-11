@@ -10,4 +10,5 @@ void main() {
         // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
         System.out.println("i = " + i);
     }
+    System.out.print("Please end this program already bro~");
 }
